@@ -1,0 +1,5 @@
+@reference './index.css';
+
+h2 {
+  @apply bg-amber-400 text-amber-950 text-center
+}

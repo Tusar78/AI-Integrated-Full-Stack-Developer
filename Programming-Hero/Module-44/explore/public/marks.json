@@ -1,0 +1,50 @@
+[
+  {
+    "id": 101,
+    "name": "Rahim",
+    "math": 85,
+    "physics": 78,
+    "chemistry": 82,
+    "ict": 92
+  },
+  {
+    "id": 102,
+    "name": "Karim",
+    "math": 72,
+    "physics": 68,
+    "chemistry": 74,
+    "ict": 88
+  },
+  {
+    "id": 103,
+    "name": "Nusrat",
+    "math": 94,
+    "physics": 90,
+    "chemistry": 89,
+    "ict": 96
+  },
+  {
+    "id": 104,
+    "name": "Tanvir",
+    "math": 65,
+    "physics": 70,
+    "chemistry": 62,
+    "ict": 79
+  },
+  {
+    "id": 105,
+    "name": "Sadia",
+    "math": 88,
+    "physics": 84,
+    "chemistry": 91,
+    "ict": 90
+  },
+  {
+    "id": 106,
+    "name": "Mehedi",
+    "math": 76,
+    "physics": 81,
+    "chemistry": 77,
+    "ict": 85
+  }
+]
