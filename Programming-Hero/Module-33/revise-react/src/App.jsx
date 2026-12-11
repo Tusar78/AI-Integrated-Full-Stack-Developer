@@ -12,6 +12,11 @@ const App = () => {
       name: "UI Kit",
       quantity: 2,
     },
+    {
+      id: 3,
+      name: "SAAS",
+      quantity: 7,
+    },
   ]);
 
   const handleIncrease = (id) => {
@@ -28,10 +33,18 @@ const App = () => {
     setCart((prevCart) =>
       prevCart.map((product) =>
         product.id === id
-          ? { ...product, quantity: product.quantity > 0 ? product.quantity - 1 : product.quantity }
+          ? {
+              ...product,
+              quantity:
+                product.quantity > 0 ? product.quantity - 1 : product.quantity,
+            }
           : product,
       ),
     );
+  };
+
+  const handleRemove = (id) => {
+    setCart((prevCart) => prevCart.filter((product) => product.id != id));
   };
 
   return (
@@ -49,6 +62,13 @@ const App = () => {
           <br />
           <button onClick={() => handleDecrease(product.id)}>
             Decrease Quantity
+          </button>
+          <br />
+          <button
+            style={{ backgroundColor: "red", color: "white" }}
+            onClick={() => handleRemove(product.id)}
+          >
+            Remove Item
           </button>
         </div>
       ))}
